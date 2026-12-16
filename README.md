@@ -1,5 +1,7 @@
 # implication-chain-set
 
+![implication-chain-set — If it’s a cat, what else must it be?](./.github/assets/readme-en.jpg)
+
 Build and query transitive implication relationships from ordered chains,
 trees, and directed graphs.
 
